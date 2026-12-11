@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Universitas Cendekia Nusantara — Portal kampus</title>
+    <meta name="description" content="Portal resmi Universitas Cendekia Nusantara: pendaftaran mahasiswa baru, SIAKAD, e-learning, layanan akademik, bimbingan tugas akhir, KKN, repository, dan karier dalam satu pintu.">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:500,600,700|instrument-sans:400,500,600&display=swap">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="config.js"></script>
+</head>
+<body>
+<a href="#isi" class="skip">Langsung ke isi</a>
+
+<div class="strip">
+    <div class="wrap strip-row">
+        <span class="strip-here">Portal Universitas Cendekia Nusantara</span>
+        <span class="strip-sep" aria-hidden="true"></span>
+        <nav aria-label="Aplikasi kampus" class="strip-nav">
+            <a data-app="siakad" href="http://localhost:8000">SIAKAD</a>
+            <a data-app="pmb" href="http://localhost:8001">PMB</a>
+            <a data-app="layanan" href="http://localhost:8002">Layanan Akademik</a>
+            <a data-app="elearning" href="http://localhost:8003">E-Learning</a>
+            <a data-app="bimbingan" href="http://localhost:8004">Bimbingan TA</a>
+            <a data-app="kkn" href="http://localhost:8005">KKN</a>
+            <a data-app="repository" href="http://localhost:8006">Repository</a>
+            <a data-app="keuangan" href="http://localhost:8007">Keuangan &amp; Karier</a>
+        </nav>
+    </div>
+</div>
+
+<header class="site-header">
+    <div class="wrap header-row">
+        <a href="#" class="brand">
+            <img src="assets/logo.png" alt="" width="44" height="44">
+            <span><strong>Universitas Cendekia Nusantara</strong><small>Medan · Sumatera Utara</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Utama">
+            <a href="#penerimaan">Penerimaan</a>
+            <a href="#program">Program studi</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#keaslian">Cek dokumen</a>
+            <a href="#riset">Riset</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <a class="btn btn-gold header-cta" data-app="pmb" data-path="/daftar" href="http://localhost:8001/daftar">Daftar kuliah</a>
+    </div>
+</header>
+
+<main id="isi">
+    <section class="hero">
+        <div class="wrap hero-grid">
+            <div>
+                <h1>Satu pintu untuk semua urusan kampus.</h1>
+                <p class="lead">Mendaftar kuliah, mengisi KRS, mengumpulkan tugas, bimbingan skripsi, KKN, sampai mengunduh slip gaji — semua layanan Universitas Cendekia Nusantara bisa dibuka dari sini.</p>
+                <dl class="facts">
+                    <div><dt>4</dt><dd>program studi sarjana</dd></div>
+                    <div><dt>2</dt><dd>fakultas</dd></div>
+                    <div><dt>8</dt><dd>layanan daring</dd></div>
+                </dl>
+            </div>
+
+            <div class="router" data-router>
+                <p class="router-q" id="router-q">Saya adalah…</p>
+                <div class="router-tabs" role="tablist" aria-labelledby="router-q">
+                    <button role="tab" aria-selected="true" aria-controls="r-calon" id="t-calon">Calon mahasiswa</button>
+                    <button role="tab" aria-selected="false" aria-controls="r-mhs" id="t-mhs" tabindex="-1">Mahasiswa</button>
+                    <button role="tab" aria-selected="false" aria-controls="r-staf" id="t-staf" tabindex="-1">Dosen &amp; staf</button>
+                    <button role="tab" aria-selected="false" aria-controls="r-umum" id="t-umum" tabindex="-1">Alumni &amp; umum</button>
+                </div>
+                <ul class="router-list" role="tabpanel" id="r-calon" aria-labelledby="t-calon">
+                    <li><a data-app="pmb" data-path="/daftar" href="http://localhost:8001/daftar"><b>Daftar mahasiswa baru</b><span>Pilih jalur, bayar formulir dengan QRIS, unggah berkas</span></a></li>
+                    <li><a data-app="pmb" href="http://localhost:8001"><b>Masuk akun pendaftar</b><span>Lanjutkan biodata, cetak kartu ujian</span></a></li>
+                    <li><a data-app="pmb" data-path="/hasil-seleksi" href="http://localhost:8001/hasil-seleksi"><b>Cek hasil seleksi</b><span>Pakai nomor pendaftaran</span></a></li>
+                    <li><a href="#program"><b>Lihat program studi</b><span>Empat prodi sarjana dan kurikulumnya</span></a></li>
+                </ul>
+                <ul class="router-list" role="tabpanel" id="r-mhs" aria-labelledby="t-mhs" hidden>
+                    <li><a data-app="siakad" data-path="/login" href="http://localhost:8000/login"><b>SIAKAD</b><span>KRS, jadwal, presensi, KHS, transkrip</span></a></li>
+                    <li><a data-app="elearning" data-path="/login" href="http://localhost:8003/login"><b>E-Learning</b><span>Materi, tugas, kuis, forum kelas</span></a></li>
+                    <li><a data-app="layanan" data-path="/login" href="http://localhost:8002/login"><b>Layanan akademik</b><span>Surat aktif kuliah, legalisir, cuti</span></a></li>
+                    <li><a data-app="keuangan" data-path="/login" href="http://localhost:8007/login"><b>Tagihan UKT</b><span>Bayar dengan QRIS, ajukan cicilan</span></a></li>
+                    <li><a data-app="bimbingan" data-path="/login" href="http://localhost:8004/login"><b>Bimbingan tugas akhir</b><span>Ajukan judul, kartu bimbingan, daftar sidang</span></a></li>
+                    <li><a data-app="kkn" data-path="/login" href="http://localhost:8005/login"><b>KKN</b><span>Daftar, logbook harian, sertifikat</span></a></li>
+                </ul>
+                <ul class="router-list" role="tabpanel" id="r-staf" aria-labelledby="t-staf" hidden>
+                    <li><a data-app="siakad" data-path="/login" href="http://localhost:8000/login"><b>SIAKAD</b><span>Perwalian, presensi kelas, input nilai</span></a></li>
+                    <li><a data-app="elearning" data-path="/login" href="http://localhost:8003/login"><b>E-Learning</b><span>Kelola kelas, nilai tugas dan kuis</span></a></li>
+                    <li><a data-app="bimbingan" data-path="/login" href="http://localhost:8004/login"><b>Bimbingan & menguji</b><span>Paraf bimbingan, nilai seminar dan sidang</span></a></li>
+                    <li><a data-app="keuangan" data-path="/login" href="http://localhost:8007/login"><b>Slip gaji & keuangan</b><span>Slip gaji PDF, penggajian, buku kas</span></a></li>
+                    <li><a data-app="repository" data-path="/login" href="http://localhost:8006/login"><b>Unggah karya ilmiah</b><span>Artikel, laporan penelitian, pengabdian</span></a></li>
+                </ul>
+                <ul class="router-list" role="tabpanel" id="r-umum" aria-labelledby="t-umum" hidden>
+                    <li><a href="#keaslian"><b>Cek keaslian dokumen</b><span>Ijazah, surat, sertifikat KKN, bukti unggah</span></a></li>
+                    <li><a data-app="repository" data-path="/telusur" href="http://localhost:8006/telusur"><b>Telusur repository</b><span>Skripsi, tesis, dan artikel sivitas</span></a></li>
+                    <li><a data-app="keuangan" data-path="/lowongan" href="http://localhost:8007/lowongan"><b>Lowongan kerja</b><span>Dosen dan tenaga kependidikan</span></a></li>
+                    <li><a data-app="bimbingan" data-path="/jadwal-ujian" href="http://localhost:8004/jadwal-ujian"><b>Jadwal seminar & sidang</b><span>Terbuka untuk dihadiri</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="penerimaan" class="band">
+        <div class="wrap band-row">
+            <div>
+                <h2>Penerimaan mahasiswa baru 2027/2028 dibuka</h2>
+                <p>Jalur reguler, prestasi, dan KIP Kuliah. Seluruh pendaftaran daring, dari formulir sampai daftar ulang.</p>
+            </div>
+            <div class="band-actions">
+                <a class="btn btn-navy" data-app="pmb" data-path="/daftar" href="http://localhost:8001/daftar">Daftar sekarang</a>
+                <a class="btn btn-line" data-app="pmb" href="http://localhost:8001">Info jalur & biaya</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="section">
+        <div class="wrap">
+            <h2 class="section-title">Layanan daring</h2>
+            <p class="section-lead">Masing-masing layanan punya akun dan alamat sendiri. Pilih yang Anda perlukan.</p>
+            <ul class="services">
+                <li>
+                    <div class="svc-head"><h3>SIAKAD</h3><span class="who">Mahasiswa · dosen · BAAK</span></div>
+                    <p>KRS dengan persetujuan dosen wali, presensi dengan kode, nilai, KHS, dan transkrip.</p>
+                    <div class="svc-links"><a data-app="siakad" href="http://localhost:8000">Buka SIAKAD</a><a data-app="siakad" data-path="/program-studi" href="http://localhost:8000/program-studi">Kurikulum</a></div>
+                </li>
+                <li>
+                    <div class="svc-head"><h3>Penerimaan Mahasiswa Baru</h3><span class="who">Calon mahasiswa · panitia</span></div>
+                    <p>Pendaftaran, pembayaran formulir, verifikasi berkas, seleksi, pengumuman, daftar ulang, NIM.</p>
+                    <div class="svc-links"><a data-app="pmb" href="http://localhost:8001">Buka PMB</a><a data-app="pmb" data-path="/hasil-seleksi" href="http://localhost:8001/hasil-seleksi">Hasil seleksi</a></div>
+                </li>
+                <li>
+                    <div class="svc-head"><h3>Layanan Akademik</h3><span class="who">Mahasiswa · alumni · BAAK</span></div>
+                    <p>Surat aktif kuliah, pengantar penelitian, legalisir, cuti, pindah prodi, surat keterangan lulus.</p>
+                    <div class="svc-links"><a data-app="layanan" href="http://localhost:8002">Buka layanan</a><a data-app="layanan" data-path="/verifikasi-surat" href="http://localhost:8002/verifikasi-surat">Verifikasi surat</a></div>
+                </li>
+                <li>
+                    <div class="svc-head"><h3>E-Learning</h3><span class="who">Mahasiswa · dosen</span></div>
+                    <p>Materi per pertemuan, tugas dengan tenggat, kuis berwaktu yang dinilai otomatis, forum kelas.</p>
+                    <div class="svc-links"><a data-app="elearning" href="http://localhost:8003">Buka e-learning</a></div>
+                </li>
+                <li>
+                    <div class="svc-head"><h3>Bimbingan Tugas Akhir</h3><span class="who">Mahasiswa · dosen · kaprodi</span></div>
+                    <p>Pengajuan judul, kartu bimbingan daring, seminar proposal, sidang, dan berita acara.</p>
+                    <div class="svc-links"><a data-app="bimbingan" href="http://localhost:8004">Buka bimbingan</a><a data-app="bimbingan" data-path="/jadwal-ujian" href="http://localhost:8004/jadwal-ujian">Jadwal sidang</a></div>
+                </li>
+                <li>
+                    <div class="svc-head"><h3>Kuliah Kerja Nyata</h3><span class="who">Mahasiswa · DPL · LPPM</span></div>
+                    <p>Pendaftaran dengan syarat SKS, kelompok lintas prodi, logbook harian, laporan, sertifikat ber-QR.</p>
+                    <div class="svc-links"><a data-app="kkn" href="http://localhost:8005">Buka KKN</a><a data-app="kkn" data-path="/lokasi-kkn" href="http://localhost:8005/lokasi-kkn">Lokasi KKN</a></div>
+                </li>
+                <li>
+                    <div class="svc-head"><h3>Repository</h3><span class="who">Umum · mahasiswa · pustakawan</span></div>
+                    <p>Skripsi, tesis, artikel, dan laporan penelitian dengan sitasi siap salin dan bukti unggah.</p>
+                    <div class="svc-links"><a data-app="repository" href="http://localhost:8006">Buka repository</a><a data-app="repository" data-path="/statistik" href="http://localhost:8006/statistik">Statistik</a></div>
+                </li>
+                <li>
+                    <div class="svc-head"><h3>Keuangan &amp; Karier</h3><span class="who">Mahasiswa · pegawai · pelamar</span></div>
+                    <p>Tagihan UKT dan cicilan, slip gaji, buku kas kampus, serta lowongan dosen dan staf.</p>
+                    <div class="svc-links"><a data-app="keuangan" href="http://localhost:8007">Buka keuangan</a><a data-app="keuangan" data-path="/lowongan" href="http://localhost:8007/lowongan">Lowongan kerja</a></div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="program" class="section section-paper">
+        <div class="wrap">
+            <h2 class="section-title">Program studi</h2>
+            <div class="faculties">
+                <div>
+                    <h3>Fakultas Teknik dan Ilmu Komputer</h3>
+                    <ul>
+                        <li><a data-app="siakad" data-path="/program-studi/57201" href="http://localhost:8000/program-studi/57201"><b>S1 Sistem Informasi</b><span>Akreditasi Baik Sekali</span></a></li>
+                        <li><a data-app="siakad" data-path="/program-studi/55201" href="http://localhost:8000/program-studi/55201"><b>S1 Informatika</b><span>Akreditasi Baik Sekali</span></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Fakultas Ekonomi dan Bisnis</h3>
+                    <ul>
+                        <li><a data-app="siakad" data-path="/program-studi/61201" href="http://localhost:8000/program-studi/61201"><b>S1 Manajemen</b><span>Akreditasi Baik</span></a></li>
+                        <li><a data-app="siakad" data-path="/program-studi/62201" href="http://localhost:8000/program-studi/62201"><b>S1 Akuntansi</b><span>Akreditasi Baik</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keaslian" class="section">
+        <div class="wrap">
+            <h2 class="section-title">Cek keaslian dokumen</h2>
+            <p class="section-lead">Dokumen resmi kampus memuat nomor atau kode QR. Masukkan nomornya untuk memastikan dokumen itu diterbitkan oleh kampus.</p>
+            <div class="verify-grid">
+                <form data-app="siakad" data-path="/verifikasi-ijazah" action="http://localhost:8000/verifikasi-ijazah" method="get">
+                    <label for="v-ijazah">Ijazah</label>
+                    <div class="field"><input id="v-ijazah" name="nomor" required placeholder="Nomor ijazah"><button>Periksa</button></div>
+                </form>
+                <form data-app="layanan" data-path="/verifikasi-surat" action="http://localhost:8002/verifikasi-surat" method="get">
+                    <label for="v-surat">Surat akademik</label>
+                    <div class="field"><input id="v-surat" name="kode" required placeholder="Kode 10 karakter"><button>Periksa</button></div>
+                </form>
+                <form data-app="kkn" data-path="/verifikasi-sertifikat" action="http://localhost:8005/verifikasi-sertifikat" method="get">
+                    <label for="v-kkn">Sertifikat KKN</label>
+                    <div class="field"><input id="v-kkn" name="kode" required placeholder="Kode 10 karakter"><button>Periksa</button></div>
+                </form>
+                <form data-app="repository" data-path="/verifikasi-unggah" action="http://localhost:8006/verifikasi-unggah" method="get">
+                    <label for="v-unggah">Bukti unggah karya ilmiah</label>
+                    <div class="field"><input id="v-unggah" name="kode" required placeholder="Kode 10 karakter"><button>Periksa</button></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="riset" class="section section-navy">
+        <div class="wrap riset-grid">
+            <div>
+                <h2 class="section-title">Riset &amp; pengabdian</h2>
+                <p class="section-lead">Karya sivitas akademika terbuka dibaca di repository, dan mahasiswa turun ke desa lewat KKN setiap semester.</p>
+                <form class="search" data-app="repository" data-path="/telusur" action="http://localhost:8006/telusur" method="get">
+                    <label for="q" class="sr-only">Cari karya ilmiah</label>
+                    <input id="q" name="q" type="search" placeholder="Cari judul, penulis, atau kata kunci">
+                    <button>Cari</button>
+                </form>
+            </div>
+            <ul class="riset-links">
+                <li><a data-app="repository" data-path="/telusur?jenis=skripsi" href="http://localhost:8006/telusur?jenis=skripsi">Skripsi mahasiswa</a></li>
+                <li><a data-app="repository" data-path="/telusur?jenis=artikel" href="http://localhost:8006/telusur?jenis=artikel">Artikel jurnal dosen</a></li>
+                <li><a data-app="kkn" data-path="/lokasi-kkn" href="http://localhost:8005/lokasi-kkn">Desa lokasi KKN</a></li>
+                <li><a data-app="bimbingan" data-path="/jadwal-ujian" href="http://localhost:8004/jadwal-ujian">Seminar &amp; sidang terbuka</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="wrap karier">
+            <div>
+                <h2 class="section-title">Bekerja di kampus</h2>
+                <p class="section-lead">Kami membuka lowongan dosen dan tenaga kependidikan. Lamar daring dan pantau tahap seleksinya dari akun Anda.</p>
+            </div>
+            <a class="btn btn-navy" data-app="keuangan" data-path="/lowongan" href="http://localhost:8007/lowongan">Lihat lowongan</a>
+        </div>
+    </section>
+</main>
+
+<footer id="kontak" class="site-footer">
+    <div class="wrap footer-grid">
+        <div>
+            <div class="brand brand-light"><img src="assets/logo.png" alt="" width="40" height="40"><span><strong>Universitas Cendekia Nusantara</strong></span></div>
+            <address>Jl. Cendekia Raya No. 17, Kota Medan<br>Sumatera Utara 20112</address>
+            <p>(061) 456 7890 · info@cendekia-nusantara.ac.id<br>Senin–Jumat 08.00–16.00, Sabtu 08.00–12.00</p>
+        </div>
+        <nav aria-label="Semua aplikasi">
+            <h3>Aplikasi kampus</h3>
+            <ul>
+                <li><a data-app="siakad" href="http://localhost:8000">SIAKAD</a></li>
+                <li><a data-app="pmb" href="http://localhost:8001">Penerimaan mahasiswa baru</a></li>
+                <li><a data-app="layanan" href="http://localhost:8002">Layanan akademik</a></li>
+                <li><a data-app="elearning" href="http://localhost:8003">E-Learning</a></li>
+                <li><a data-app="bimbingan" href="http://localhost:8004">Bimbingan tugas akhir</a></li>
+                <li><a data-app="kkn" href="http://localhost:8005">KKN</a></li>
+                <li><a data-app="repository" href="http://localhost:8006">Repository</a></li>
+                <li><a data-app="keuangan" href="http://localhost:8007">Keuangan &amp; karier</a></li>
+            </ul>
+        </nav>
+        <div>
+            <h3>Tentang situs ini</h3>
+            <p>Universitas Cendekia Nusantara adalah kampus fiktif untuk proyek portofolio. Seluruh nama, data, dan dokumen di dalamnya rekaan.</p>
+            <p>Dikembangkan oleh <a href="https://github.com/damannsembiring23" rel="noopener">Daman Sembiring</a>.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+// Sesuaikan semua tautan dengan alamat di config.js.
+(function () {
+    var apps = window.KAMPUS_APPS || {};
+    document.querySelectorAll('[data-app]').forEach(function (el) {
+        var base = apps[el.dataset.app];
+        if (!base) return;
+        var url = base.replace(/\/$/, '') + (el.dataset.path || '');
+        if (el.tagName === 'FORM') el.action = url; else el.href = url;
+    });
+
+    // Pemilih "Saya adalah…" (tab dengan tombol panah).
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.router-tabs [role=tab]'));
+    function select(tab) {
+        tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute('aria-selected', on);
+            t.tabIndex = on ? 0 : -1;
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { select(t); });
+        t.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowRight') select(tabs[(i + 1) % tabs.length]);
+            if (e.key === 'ArrowLeft') select(tabs[(i - 1 + tabs.length) % tabs.length]);
+        });
+    });
+})();
+</script>
+</body>
+</html>
